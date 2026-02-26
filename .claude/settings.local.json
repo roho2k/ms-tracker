@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd /c/git/ms-tracker && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack 2>&1)",
+      "Bash(cd /c/git && echo \"No\" | npx create-next-app@latest ms-tracker-temp --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack 2>&1)",
+      "Bash(cp:*)",
+      "Bash(cd /c/git && cp ms-tracker-temp/eslint.config.mjs ms-tracker/ && cp ms-tracker-temp/next-env.d.ts ms-tracker/ && cp ms-tracker-temp/postcss.config.mjs ms-tracker/ 2>&1)",
+      "Bash(tail:*)",
+      "Bash(cd /c/git/ms-tracker && npm install @supabase/supabase-js @supabase/ssr @tanstack/react-query react-hook-form @hookform/resolvers zod 2>&1)",
+      "Bash(cd /c/git/ms-tracker && npx shadcn@latest init -d 2>&1)",
+      "Bash(cd /c/git/ms-tracker && npx shadcn@latest add button input card dialog label select badge separator sheet sonnet -y 2>&1)",
+      "Bash(cd /c/git/ms-tracker && npx shadcn@latest add button input card dialog label select badge separator sheet sonner dropdown-menu -y 2>&1)",
+      "Bash(cd /c/git/ms-tracker && npm ls @supabase/ssr @supabase/supabase-js 2>&1)",
+      "Bash(cd /c/git/ms-tracker && npm install googleapis 2>&1)",
+      "Bash(cd /c/git/ms-tracker && node -e \"const pkg = require\\('@supabase/supabase-js/package.json'\\); console.log\\(pkg.version\\)\" 2>&1)",
+      "Bash(cd /c/git/ms-tracker && npx shadcn@latest add switch textarea -y 2>&1)",
+      "Bash(cd /c/git/ms-tracker && npm install html-to-text && npm install -D @types/html-to-text 2>&1)",
+      "Bash(cd /c/git/ms-tracker && npm install ag-grid-community ag-grid-react 2>&1)",
+      "Bash(head:*)",
+      "Bash(cd /c/git/ms-tracker && npx shadcn@latest add skeleton -y 2>&1)",
+      "Bash(cd /c/git/ms-tracker && git init && git add -A 2>&1)"
+    ]
+  }
+}
